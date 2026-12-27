@@ -14,7 +14,7 @@ End-to-end data analysis project using SQL Server, Excel and Power BI on the Glo
 - Power BI: 3-page interactive report
 
 ## Project Files
-- `Data_Qualty.sql`: data quality checks
+- `Data_Quality.sql`: data quality checks
 - `KPIs.sql`: key performance indicators
 - `Sales_Analysis.sql`: sales analysis queries
 - `Advanced_SQL.sql`: advanced queries
